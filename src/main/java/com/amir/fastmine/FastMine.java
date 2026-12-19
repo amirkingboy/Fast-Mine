@@ -15,7 +15,7 @@ public class FastMine implements ModInitializer {
 	public static volatile boolean enabled = true;
 
 	/** true = only stone-type blocks, false = every block (toggled with the key, default V). */
-	public static volatile boolean stoneOnly = true;
+	public static volatile boolean stoneOnly = false;
 
 	@Override
 	public void onInitialize() {
