@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "fastmine",
+  "version": "${version}",
+  "name": "FastMine",
+  "description": "Mine stone faster. Toggle with a key (default: R). Press V to switch between stone-only and all blocks.",
+  "authors": ["Amir"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.amir.fastmine.FastMine"],
+    "client": ["com.amir.fastmine.FastMineClient"]
+  },
+  "mixins": ["fastmine.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
